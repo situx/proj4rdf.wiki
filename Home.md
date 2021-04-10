@@ -11,7 +11,7 @@ Notes:
 2. From the [FAQ](https://proj.org/faq.html): WKT or SRID’s are preferred over PROJ strings as they can contain more information about a given CRS
 * OGC [CRS Well Known Text (WKT)](http://docs.opengeospatial.org/is/18-010r7/18-010r7.html)
 * OGC Discrete Global Grid Systems (DGGS)
-* OGC Abstract Specification Topic 2: [Referencing by coordinates](https://docs.opengeospatial.org/as/18-005r4/18-005r4.html)
+* OGC Abstract Specification Topic 2: [Referencing by coordinates](https://docs.opengeospatial.org/as/18-005r4/18-005r4.html) (equal to ISO 19111:2018)
 * The OGC maintains a registry of CRS URIs at http://www.opengis.net/def/crs
 * [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html)
 * https://spatialreference.org/
