@@ -13,7 +13,7 @@ Notes:
 * OGC Discrete Global Grid Systems (DGGS)
 * OGC Abstract Specification Topic 2: [Referencing by coordinates](https://docs.opengeospatial.org/as/18-005r4/18-005r4.html)
 * The OGC maintains a registry of CRS URIs at http://www.opengis.net/def/crs
-* EPSG Geodetic Parameter Dataset
+* [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html)
 * https://spatialreference.org/
 * Ontology for CRS by IGN France: http://data.ign.fr/def/ignf/20190213.htm
 
