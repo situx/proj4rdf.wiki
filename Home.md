@@ -24,3 +24,5 @@ Notes:
 * Allow SRSs that are not based on coordinates (for example: [what3words](https://what3words.com/) or [Geohash](https://en.wikipedia.org/wiki/Geohash))
 * Allow usage of [selenographic coordinates](https://en.wikipedia.org/wiki/Selenographic_coordinates) and/or coordinates for other celestial bodies
 * Allow local CRSs to be related to global CRSs (for instance by specifying a point of origin in terms of a broader SRS)
+* Allow easy retrieval of the units of a CRS, to allow the specification of distance units to be used for interpretation of properties of geometric objects (for example size or spatial accuracy).
+
