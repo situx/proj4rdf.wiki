@@ -6,9 +6,9 @@ Coordinate Reference System (CRS) and Spatial Reference System (SRS) are often t
 # Related initiatives
 * [PROJ](https://proj.org/about.html) - a library for coordinate transformations.
 
-Notes: 
-1. PROJ does not handle vertical coordinates
-2. From the [FAQ](https://proj.org/faq.html): WKT or SRID’s are preferred over PROJ strings as they can contain more information about a given CRS
+    Notes: 
+    1. PROJ does not handle vertical coordinates
+    2. From the [FAQ](https://proj.org/faq.html): WKT or SRID’s are preferred over PROJ strings as they can contain more information about a given CRS
 * OGC [CRS Well Known Text (WKT)](http://docs.opengeospatial.org/is/18-010r7/18-010r7.html)
 * OGC Discrete Global Grid Systems (DGGS)
 * OGC Abstract Specification Topic 2: [Referencing by coordinates](https://docs.opengeospatial.org/as/18-005r4/18-005r4.html) (equal to ISO 19111:2018)
