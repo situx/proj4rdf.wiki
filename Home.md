@@ -15,7 +15,8 @@ Notes:
 * The OGC maintains a registry of CRS URIs at http://www.opengis.net/def/crs
 * [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html) (based on ISO 19111)
 * https://spatialreference.org/
-* Ontology for CRS by IGN France: http://data.ign.fr/def/ignf/20190213.htm
+* Ontology for CRS by IGN France: http://data.ign.fr/def/ignf/20190213.htm (based on ISO 19111)
+* [IfcOwl](https://pi.pauwel.be/evoc/ifc_W3ID/20151211/IFC4_ADD1/) contains CRS elements. For example: [IfcCoordinateReferenceSystem](https://pi.pauwel.be/evoc/ifc_W3ID/20151211/IFC4_ADD1/#IfcCoordinateReferenceSystem).
 
 # Possible requirements and use cases for an SRS ontology
 * Support definition of dynamic SRSs
