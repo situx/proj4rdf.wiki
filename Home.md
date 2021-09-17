@@ -35,6 +35,7 @@ A spatial reference system (SRS) is a system for establishing spatial position. 
 * Ontology for CRS by IGN France: http://data.ign.fr/def/ignf/20190213.htm (based on ISO 19111)
 * [IfcOwl](https://pi.pauwel.be/evoc/ifc_W3ID/20151211/IFC4_ADD1/) contains CRS elements. For example: [IfcCoordinateReferenceSystem](https://pi.pauwel.be/evoc/ifc_W3ID/20151211/IFC4_ADD1/#IfcCoordinateReferenceSystem).
 
+
 # Possible requirements and use cases for a CRS ontology
 * Support definition of dynamic CRSs
 * Allow easy definition of custom CRSs
@@ -43,4 +44,5 @@ A spatial reference system (SRS) is a system for establishing spatial position. 
 * Allow usage of [selenographic coordinates](https://en.wikipedia.org/wiki/Selenographic_coordinates) and/or coordinates for other celestial bodies
 * Allow local CRSs to be related to global CRSs (for instance by specifying a point of origin in terms of a broader SRS)
 * Allow easy retrieval of the units of a CRS, to allow the specification of distance units to be used for interpretation of properties of geometric objects (for example size or spatial accuracy).
+* An ontology based on ISO 19111: https://def.isotc211.org/ontologies/iso19111/
 
